@@ -6,6 +6,8 @@ Failed    XX
   
 **LIST:**  
   
+// BUG: Contagem de players está problemática.  
+  
 // Fazer UI de configuração pré-jogo, tela inicial deve ter Start Server, Connect Server e espaço para inserir o nome. Ao criar/entrar um servidor, deve aparecer uma tela básica com 6(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.  
 
 // BUG: Quando um CLIENT conecta, disconecta e conecta denovo, CLIENT-SIDE aparecem 2 prefabs na mesma posição.  
