@@ -1,9 +1,6 @@
 Legenda: 
-
 + To do
-
 * Done
-
 - Failed
 
 
