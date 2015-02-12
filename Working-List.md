@@ -4,7 +4,7 @@ Done      !!
 Failed    XX  
    
   
-**LIST:**  
+**LIST**  
 ---------------------------------------------------------------------------------------------------- 
 // Fazer UI de configuração pré-jogo, tela inicial deve ter Start Server, Connect Server e espaço para inserir o nome. Ao criar/entrar um servidor, deve aparecer uma tela básica com 6(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.  
 
