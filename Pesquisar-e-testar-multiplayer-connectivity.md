@@ -14,6 +14,6 @@ Com uma instância executada pelo build and run e outra no próprio unity, em um
   
 PS: Não saia da tela com o cubo, não existem paredes. bjs  
   
-Estimado:  8/13
-Concluído em: 12/02/15
+Estimado:  8/13  
+Concluído em: 12/02/15  
 João Teló
