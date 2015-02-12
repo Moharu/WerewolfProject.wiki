@@ -6,9 +6,9 @@ Failed    XX
   
 **LIST:**  
   
-// Fazer UI de configuração pré-jogo, tela inicial deve ter Start Server, Connect Server e espaço para inserir o nome. Ao criar/entrar um servidor, deve aparecer uma tela básica com 6(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.
+// Fazer UI de configuração pré-jogo, tela inicial deve ter Start Server, Connect Server e espaço para inserir o nome. Ao criar/entrar um servidor, deve aparecer uma tela básica com 6(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.  
 
-// BUG: Quando um CLIENT conecta, disconecta e conecta denovo, CLIENT-SIDE aparecem 2 blocos na mesma posição.
+// BUG: Quando um CLIENT conecta, disconecta e conecta denovo, CLIENT-SIDE aparecem 2 prefabs na mesma posição.  
 
 !! Portar a multiplayer connectivity para a MainScene, spawnando um prefab de jogador em posição específica para cada conexão.
 
