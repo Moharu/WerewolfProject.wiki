@@ -19,6 +19,6 @@ Failed    XX
 !! [Pesquisar e testar Multiplayer Connectivity](https://github.com/Moharu/WerewolfProject/wiki/Pesquisar-e-testar-multiplayer-connectivity)
  
 # BUGs
-// Achar BUGs
+// Achar BUGs  
 !! Contagem de players está problemática.  
 !! Quando um CLIENT conecta, disconecta e conecta denovo, CLIENT-SIDE aparecem 2 prefabs na mesma posição. 
