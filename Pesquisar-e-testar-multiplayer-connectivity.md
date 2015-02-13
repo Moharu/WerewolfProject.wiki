@@ -12,7 +12,7 @@ Build and Run
   
 Com uma instância executada pelo build and run e outra no próprio unity, em uma delas crie e um servidor. Na outra, dê um refresh hosts e depois conecte no servidor que aparecer.  
   
-PS: Não saia da tela com o cubo, não existem paredes. bjs  
+PS: Não saia da tela com o cubo, não existem paredes e nem ombros. bjs  
   
 Estimado:  8/13  
 Concluído em: 12/02/15  
