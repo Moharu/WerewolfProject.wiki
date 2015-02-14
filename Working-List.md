@@ -6,9 +6,11 @@ Failed    XX
   
 **LIST**  
 ---------------------------------------------------------------------------------------------------- 
-// Fazer logo / start screen  
+// Ajeitar o lobby para exibir o nome de cada jogador  
   
-// Ao criar/entrar um servidor, deve aparecer uma tela básica com 8(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.  
+!! Fazer logo / start screen  
+  
+!! Ao criar/entrar um servidor, deve aparecer uma tela básica com 6(a ser alterado posteriormente) slots para jogadores, cada conexão deve ocupar um espaço e o nome deve ser preenchido. Habilitar um botão Start Game para o host.  
   
 !! Fazer UI de configuração pré-jogo, tela inicial deve ter Start Server, Connect Server e espaço para inserir o nome.  
   
