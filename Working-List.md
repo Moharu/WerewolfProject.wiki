@@ -6,6 +6,8 @@ Failed    XX
   
 **LIST**  
 ---------------------------------------------------------------------------------------------------- 
+// Criar botão de "Start Game" no lobby (somente para o Host?). Ao clicar, criar X personagens, sendo X o número de jogadores já conectados. Sugiro outra cena para organização.
+
 // Ajeitar o lobby para exibir o nome de cada jogador  
   
 !! Fazer logo / start screen  
